@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Virtual Try-On Studio",
+  "description": "An AI-powered photo application to normalize product and model images and perform a virtual try-on using the Gemini 'nano-banana' model."
+}
